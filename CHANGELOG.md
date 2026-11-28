@@ -1,5 +1,13 @@
 # Bitácora de Fase III
 
+## 1.1.0 · 28 de noviembre de 2026
+
+- Amplié los tres documentos con datos, auditoría, optimización, stack y valor esperado del negocio.
+- Incorporé bitácora y procedencia por commits, capturas reales de Actions y Docker, y diez referencias por documento.
+- Regeneré PDF y Word con revisión visual; actualicé los tres Google Docs y comprobé su lectura en incógnito.
+- Preparé teleprompter de 6:40, ocho láminas y guía de grabación. La voz personal sigue pendiente; conservé el video sintético identificado.
+- Conservé modelo, umbral 0.20, pruebas y configuración de ingeniería. Las mejoras se organizaron en seis ramas secuenciales con PR y validación antes de fusionar.
+
 ## 1.0.0 · 26 de noviembre de 2026
 
 - Conservé el modelo y umbral de Actividad 6 y documenté los commits de continuidad.

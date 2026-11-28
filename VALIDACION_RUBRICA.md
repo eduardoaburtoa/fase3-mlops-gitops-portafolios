@@ -19,4 +19,10 @@
 - Documentos PDF y Word revisados visualmente y convertidos a Google Docs.
 - Video MP4 con imagen y audio, ocho escenas y decodificación sin errores.
 
-Esta matriz documenta cobertura y evidencias. La calificación y la aceptación de una entrevista dramatizada corresponden al docente; el guion queda disponible para una grabación personal si se requiere.
+Esta matriz documenta cobertura y evidencias. La calificación y la aceptación de una entrevista dramatizada corresponden al docente; la grabación personal solicitada está pendiente y no se considera acreditada por el video sintético.
+
+## Revisión editorial · 28 de noviembre de 2026
+
+Los PDF finales contienen 10, 11 y 10 páginas, respectivamente: 8, 9 y 8 de contenido, excluyendo portada y declaración de IA. Se verificaron visualmente tablas y figuras. Cada documento incluye diez referencias, conclusiones propias y cobertura de los cuatro apartados. El portfolio incorpora el stack y las proyecciones de Fase I, identificadas como expectativas, no resultados financieros observados.
+
+Los tres Google Docs se actualizaron en el mismo enlace y se abrieron sin cuenta en una ventana de incógnito. Se incorporaron bitácora, registro de versiones, capturas reales de Actions y Docker, y material para la grabación personal. [Comparación y ramas](evidencias/cierre_revision.md).
