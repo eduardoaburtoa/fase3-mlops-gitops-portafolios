@@ -17,3 +17,7 @@
 Las mediciones son de laboratorio. Las cuatro ventanas incluyen 80 inferencias y 40 lentas por la inyección deliberada. La recuperación no elimina el consumo del presupuesto. La carpeta antecedentes conserva resultados históricos identificados como tales.
 
 [Segunda ejecución local](despliegue_revision_final.json): confirmó otra vez el ciclo completo con la versión corregida. El reporte y la gráfica mantienen la primera medición de despliegue.json; container_logs.jsonl corresponde a la segunda ejecución y contiene únicamente registros JSON estructurados. La auditoría conserva la secuencia de ambas corridas.
+
+## Proceso y cierre editorial
+
+[Antes y después, ramas y pruebas](cierre_revision.md) · [Bitácora](bitacora.md) · [Registro de versiones](registro_versiones.md) · [Capturas de revisión](capturas_revision.json).

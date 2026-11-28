@@ -19,6 +19,8 @@ Asistente de preparación de revisiones de portafolio. Esta fase convierte el mo
 | **Operación del servicio** | [Leer](documentos/02_Operacion.md) · [PDF](documentos/02_Operacion.pdf) |
 | **Portfolio técnico estratégico** | [Leer](documentos/03_Portfolio.md) · [PDF](documentos/03_Portfolio.pdf) |
 | **Entrevista profesional** | [Video MP4 de 5 minutos](video/Entrevista_FaseIII.mp4) · [Guion](video/Guion_entrevista.md) |
+| **Graba tu presentación** | [Teleprompter de 6:40](video/Teleprompter.md) · [Ocho láminas PDF](video/Fondo_entrevista.pdf) · [Presentación HTML descargable](video/fondo_presentacion.html) · [Cómo grabar](video/COMO_GRABAR.md) |
+| **Proceso y revisión final** | [Bitácora](evidencias/bitacora.md) · [Versiones](evidencias/registro_versiones.md) · [Antes y después](evidencias/cierre_revision.md) |
 | **Evidencias y capturas** | [Índice verificable](evidencias/README.md) |
 | Automatización de integración y despliegue | [Pipeline](.github/workflows/pipeline.yml) |
 | API e integración | [Backend](backend/main.py) |
@@ -84,6 +86,6 @@ Cinco vistas: resultados, pipeline, incidentes, contexto y documentación. Muest
 | Pipeline automatizado | CI, CD, pruebas, hashes y exportación MLflow |
 | Operación técnica | SLO, auditoría, incidentes y rollback ejecutado |
 | Portfolio profesional | Problema, valor esperado, decisiones, resultados y límites |
-| Presentación e entrevista | MP4 de 5 minutos con ocho preguntas técnicas y de gestión |
+| Presentación e entrevista | Material preparado; **grabación con voz propia pendiente**. Se conserva el MP4 sintético identificado |
 
 La entrevista usa narración sintética y un guion dramatizado en primera persona. No reproduce la voz real del autor. [Bitácora y mejoras](CHANGELOG.md).
