@@ -1,5 +1,11 @@
 # Bitácora de Fase III
 
+## 29 de noviembre de 2026 · Entrevista final publicada
+
+- Reemplacé el MP4 anterior por la entrevista de 7:35 con mis 8 respuestas grabadas, 8 preguntas con voz femenina generada con IA e intro visual de Gemini.
+- Conservé el fondo blanco, las gráficas animadas y la música; retiré el teleprompter y sus enlaces.
+- Actualicé el guion, la validación de duración y SHA-256, y las declaraciones de autoría en los documentos.
+
 ## 1.1.2 · 28 de noviembre de 2026
 
 - Preparé el activador coordinado del video, con respaldo, medición real y candado de consistencia; no lo ejecuté sobre la entrega.
@@ -17,7 +23,7 @@
 - Amplié los tres documentos con datos, auditoría, optimización, stack y valor esperado del negocio.
 - Incorporé bitácora y procedencia por commits, capturas reales de Actions y Docker, y diez referencias por documento.
 - Regeneré PDF y Word con revisión visual; actualicé los tres Google Docs y comprobé su lectura en incógnito.
-- Preparé teleprompter de 6:40, ocho láminas y guía de grabación. La voz personal sigue pendiente; conservé el video sintético identificado.
+- Preparé teleprompter de 6:40, ocho láminas y guía de grabación. En esa revisión la grabación personal seguía pendiente; la entrega actual lo reemplaza con las respuestas grabadas de Eduardo.
 - Conservé modelo, umbral 0.20, pruebas y configuración de ingeniería. Las mejoras se organizaron en seis ramas secuenciales con PR y validación antes de fusionar.
 
 ## 1.0.0 · 26 de noviembre de 2026
@@ -28,7 +34,7 @@
 - Construí y ejecuté Docker localmente; probé deriva de estado, candidato no listo y retardo de 400 ms con rollback.
 - Publiqué CI y CD académico: primera corrida completa 45922494111 aprobada en GitHub Actions.
 - Corregí la comprobación de autenticación en la reconciliación y el registro de excepciones del middleware.
-- Validé las cinco vistas de Streamlit y produje documentos PDF, Word y Google Docs, más una entrevista MP4 con narración sintética.
+- Validé las cinco vistas de Streamlit y produje documentos PDF, Word y Google Docs, más un ensayo MP4 previo a la grabación personal, posteriormente reemplazado en la entrega.
 
 ### Iteraciones y límites
 

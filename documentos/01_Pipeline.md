@@ -155,6 +155,13 @@ Universidad Tecmilenio. (2026). *Gestión de proyectos de inteligencia artificia
 | Pipeline automatizado de IA | Validación de código y datos, versionado y CD temporal | 01_Pipeline.pdf, workflow y corridas Actions |
 | Operación técnica | Métricas, auditoría, incidentes y optimización delimitada | 02_Operacion.pdf y archivos de evidencia |
 | Portfolio técnico estratégico | Valor esperado, stack, trayectoria y resultados | 03_Portfolio.pdf y business case de Fase I |
-| Entrevista profesional | Guion, MP4 existente y material de grabación personal | Video sintético identificado; grabación propia pendiente |
+| Entrevista profesional | Guion, MP4 final y validación de duración y hash | Respuestas del autor; preguntas e intro con IA declarada |
 
 Este documento fue estructurado precisamente para cubrir esos 4 apartados de forma explícita y verificable.
+
+
+### Autoría de la entrevista final
+
+Las respuestas están grabadas con la voz de Eduardo Aburto. Las 8 preguntas usan una voz femenina generada con IA y la introducción visual procede del clip de Gemini. Es una simulación académica de entrevista, no una entrevista laboral real.
+
+ChatGPT/Codex apoyó la edición audiovisual. Microsoft Edge TTS generó las preguntas; Gemini aportó la intro visual. [Declaración de uso de IA](declaracion_ia.json).

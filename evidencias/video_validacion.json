@@ -1,8 +1,28 @@
 {
-  "duration_seconds": 299.104898,
+  "duration_seconds": 454.659,
   "format": "MP4 H264 AAC",
-  "size_bytes": 4312977,
-  "narration": "Synthetic macOS Paulina; not the author voice",
-  "scenes": 8,
+  "size_bytes": 18996042,
+  "narration": "Respuestas de Eduardo Aburto; entrevistadora generada con IA",
+  "author_confirmed": true,
+  "sha256": "4fb2cd2a0cb4ae2b83ea6d7c3f73e5c931a504aab662455d6cb7c77f848a901c",
+  "interviewer": {
+    "ai_generated": true,
+    "voice": "es-MX-DaliaNeural",
+    "questions": 8
+  },
+  "answers": {
+    "source": "8 grabaciones proporcionadas por Eduardo Aburto",
+    "count": 8,
+    "ai_generated": false
+  },
+  "intro": {
+    "ai_generated": true,
+    "source": "Gemini; clip aportado por el autor"
+  },
+  "resolution": [
+    1920,
+    1080
+  ],
+  "chapters": 8,
   "decode_errors": 0
 }

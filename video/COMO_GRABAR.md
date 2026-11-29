@@ -1,43 +1,23 @@
-# Cómo grabar la entrevista con mi voz
+# Producción y validación de la entrevista final
 
-## Preparación
+La versión publicada dura **7:35 (454.659 segundos)**, en Full HD 1920×1080, H.264 y AAC. Conserva mis 8 respuestas grabadas, el diseño blanco, las gráficas animadas y la música instrumental original. Cada respuesta está precedida por una pregunta con voz femenina en español de México.
 
-1. Ensayar [Teleprompter](Teleprompter.md) con cronómetro; objetivo 5–7 minutos. Las marcas son orientativas.
-2. Abrir las ocho láminas con `python video/generar_fondo.py` y luego `video/fondo_presentacion.html`. Flechas derecha e izquierda cambian de lámina; pantalla completa del navegador ayuda a evitar distracciones. El HTML se genera localmente y se exportará con los entregables finales.
-3. Usar OBS Studio desde [su sitio oficial](https://obsproject.com/). Su [guía inicial](https://obsproject.com/kb/quick-start-guide/) explica cómo combinar fuentes. En macOS, añadir **macOS Screen Capture** para la ventana de las láminas y **Video Capture Device** para la cámara. Añadir el micrófono como fuente de audio. No iniciar transmisión en vivo.
-4. Colocar la cámara a la altura de los ojos, luz de frente y fondo sencillo. Reservar la esquina inferior derecha para mi imagen, sin tapar cifras. Cerrar notificaciones y cualquier ventana con información bancaria real.
-5. Grabar una prueba de 20 segundos: escucharla con audífonos, comprobar que mi voz no sature y que las letras se lean. Dar personalmente a OBS los permisos de cámara, micrófono y pantalla que solicite macOS.
+Las respuestas están grabadas con la voz de Eduardo Aburto. Las 8 preguntas usan una voz femenina generada con IA y la introducción visual procede del clip de Gemini. Es una simulación académica de entrevista, no una entrevista laboral real.
 
-## Grabación
+[Ver entrevista](Entrevista_FaseIII.mp4) · [Guion final](Guion_entrevista.md) · [Validación y SHA-256](../evidencias/video_validacion.json)
 
-Elegir 1920×1080 y 30 fps si el equipo lo permite; 1280×720 también es suficiente. Grabar a archivo local, preferentemente MKV; usar Archivo → Remux de grabaciones para obtener MP4 al terminar. Leer las preguntas y responder con mi voz natural. Dejar pausas y mirar a cámara al explicar decisiones; no limitarme a leer cifras sin interpretarlas. Una toma completa facilita demostrar continuidad y dominio.
-
-Las instrucciones de fuentes se apoyan en [captura de pantalla macOS](https://obsproject.com/kb/macos-screen-capture-source) y [cámara](https://obsproject.com/kb/video-capture-sources) de OBS. La configuración propuesta debe probarse en mi equipo.
-
-## Verificación y sustitución
-
-Guardar como `Entrevista_Eduardo_original.mp4`, fuera del archivo publicado, y compartirlo en este chat. No borrar todavía `Entrevista_FaseIII.mp4`.
+## Comprobación del archivo
 
 ```bash
-ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height -of json Entrevista_Eduardo_original.mp4
-ffmpeg -v error -i Entrevista_Eduardo_original.mp4 -f null -
-```
-
-Comprobar duración de 300 a 420 segundos, imagen y audio presentes y ausencia de errores de decodificación. Escuchar principio, mitad y final; confirmar que las ocho preguntas y respuestas sean comprensibles. El análisis de codecs no puede verificar quién habla: Eduardo deberá confirmar que la grabación y la narración son propias.
-
-Tras recibir y revisar la grabación, se reemplazará el MP4, se actualizará video_validacion.json y se retirarán las declaraciones de narración sintética de la documentación vigente. Mientras tanto, esas declaraciones permanecen y la autenticidad de una defensa personal sigue pendiente.
-
-## Activación coordinada del MP4
-
-El script está preparado, pero **no se ha ejecutado sobre la entrega**. Primero escuchar el archivo completo y confirmar que la voz y la exposición son propias. Los codecs no demuestran identidad. Si se incluye una introducción generada con IA, conservar su atribución visual; no presentarla como una filmación real.
-
-Desde la raíz del repositorio, con Python 3, FFmpeg, LibreOffice y Poppler instalados y `ffprobe`, `ffmpeg`, `soffice` y `pdftotext` disponibles en PATH:
-
-```bash
-python3 scripts/activar_voz_propia.py "/ruta/Entrevista_Eduardo_final.mp4" --confirmar-voz-propia
+ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,width,height -of json video/Entrevista_FaseIII.mp4
+ffmpeg -v error -xerror -i video/Entrevista_FaseIII.mp4 -f null -
 python -m pytest pruebas -q
 ```
 
-El script también reconoce las herramientas ya instaladas en el entorno local de Codex. En otra computadora deben instalarse los requisitos; el candado de PDF requiere Poppler también en CI una vez activada la voz propia. En macOS, LibreOffice puede requerir añadir `/Applications/LibreOffice.app/Contents/MacOS` al PATH. El proceso verifica pistas, duración y decodificación, prepara las sustituciones de los doce textos y la declaración, actualiza Word y vuelve a exportar PDF. Si detecta afirmaciones desconocidas o falla una dependencia, no publica los cambios preparados. Imprime archivos tocados y menciones sin resolver. Mantiene el primer video como respaldo y no lo sobrescribe al repetir la activación. No hace commit ni sube archivos por sí solo.
+La duración medida incluye la intro, 8 preguntas y 8 respuestas. La pauta anterior de 5–7 minutos era orientativa; la versión final aprobada por el autor dura 7:35. Los codecs no demuestran identidad: las respuestas proceden de los 8 audios proporcionados por Eduardo. Las preguntas se generaron con la voz es-MX-DaliaNeural; el clip de apertura se atribuye a Gemini y no se presenta como una filmación real.
 
-Después: revisar visualmente PDF y Word, comprobar paginación y actualizar los tres Google Docs en sus mismos enlaces. El script no dispone de credenciales para editar esos documentos remotos. La revisión del video debe confirmar que las ocho respuestas son audibles y que la presentación no incorpora cifras o atribuciones falsas. Sólo después publicar el conjunto en un PR con pruebas aprobadas.
+## Sustitución y mantenimiento
+
+El MP4 reemplaza la versión anterior en la misma ruta, por lo que los enlaces existentes siguen funcionando. Se retiró el teleprompter por petición del autor. Git conserva versiones anteriores en su historial; no se incluye un segundo MP4 de ensayo en la entrega actual.
+
+El activador `scripts/activar_voz_propia.py` corresponde al flujo anterior de narración exclusivamente personal. No se utiliza para esta entrevista de autoría mixta; rechaza su activación para evitar borrar las atribuciones de IA. Cualquier nueva edición debe actualizar duración, hash, guion y declaraciones, mantener las atribuciones y pasar las pruebas antes de publicarse.
