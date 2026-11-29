@@ -2,7 +2,11 @@
 
 # Fase III · Resultados
 
+[Objetivo](#objetivo) · [Resultados](#resultados) · [Arquitectura](#arquitectura) · [Pipeline](#pipeline) · [Operación](#operacion) · [Portfolio](#portfolio) · [Entrevista](#entrevista) · [Rúbrica](#rubrica) · [Reproducción](#reproduccion)
+
 **Eduardo Aburto Angulo · Gestión de proyectos de inteligencia artificial**
+
+<a id="objetivo"></a>
 
 Asistente de preparación de revisiones de portafolio. Esta fase convierte el modelo de las entregas anteriores en un servicio con validación, seguimiento de experimentos y despliegue reproducible. Como banquero Sr., mi criterio es priorizar una revisión útil para el cliente, preservar su perfil y mantener trazabilidad de cada decisión.
 
@@ -15,10 +19,10 @@ Asistente de preparación de revisiones de portafolio. Esta fase convierte el mo
 | Contenido | Acceso |
 |---|---|
 | **Documentos y versiones editables** | [PDF, Word y Google Docs](documentos/README.md) |
-| **Pipeline explicativo** | [Leer](documentos/01_Pipeline.md) · [PDF](documentos/01_Pipeline.pdf) |
-| **Operación del servicio** | [Leer](documentos/02_Operacion.md) · [PDF](documentos/02_Operacion.pdf) |
-| **Portfolio técnico estratégico** | [Leer](documentos/03_Portfolio.md) · [PDF](documentos/03_Portfolio.pdf) |
-| **Entrevista profesional** | [Video MP4 de 5 minutos](video/Entrevista_FaseIII.mp4) · [Guion](video/Guion_entrevista.md) |
+| <a id="pipeline"></a>**Pipeline explicativo** | [Leer](documentos/01_Pipeline.md) · [PDF](documentos/01_Pipeline.pdf) |
+| <a id="operacion"></a>**Operación del servicio** | [Leer](documentos/02_Operacion.md) · [PDF](documentos/02_Operacion.pdf) |
+| <a id="portfolio"></a>**Portfolio técnico estratégico** | [Leer](documentos/03_Portfolio.md) · [PDF](documentos/03_Portfolio.pdf) |
+| <a id="entrevista"></a>**Entrevista profesional** | [Video MP4 de 5 minutos](video/Entrevista_FaseIII.mp4) · [Guion](video/Guion_entrevista.md) |
 | **Graba tu presentación** | [Teleprompter de 6:40](video/Teleprompter.md) · [Ocho láminas PDF](video/Fondo_entrevista.pdf) · [Presentación HTML descargable](video/fondo_presentacion.html) · [Cómo grabar](video/COMO_GRABAR.md) |
 | **Proceso y revisión final** | [Bitácora](evidencias/bitacora.md) · [Versiones](evidencias/registro_versiones.md) · [Antes y después](evidencias/cierre_revision.md) |
 | **Evidencias y capturas** | [Índice verificable](evidencias/README.md) |
@@ -33,9 +37,13 @@ Asistente de preparación de revisiones de portafolio. Esta fase convierte el mo
 | Tablero Streamlit | [Aplicación](app.py) |
 | Continuidad y procedencia | [Registro de fuentes](evidencias/procedencia.json) |
 
+<a id="resultados"></a>
+
 ## Resultados del modelo congelado
 
 Reevaluación de 452 noticias financieras en inglés: accuracy **0.9226**, precision **0.6711**, recall **0.8361**, F1 **0.7445**, ROC-AUC **0.9548**. Umbral preservado: **0.20**. Matriz de confusión: TN 366, FP 25, FN 10, TP 51. La recarga desde MLflow produjo predicciones idénticas. Estos resultados no demuestran rentabilidad de fondos mexicanos ni sustituyen una validación de dominio.
+
+<a id="reproduccion"></a>
 
 ## Reproducción
 
@@ -63,6 +71,8 @@ Los 150 clientes con personalidad de superhéroes y villanos son ficticios, con 
 
 [Actividad 4](https://github.com/eduardoaburtoa/motor-senales-nlp) · [Actividad 5](https://github.com/eduardoaburtoa/actividad5-mlflow-portafolios) · [Actividad 6](https://github.com/eduardoaburtoa/actividad6-evaluacion-portafolios) · [Fase II](https://github.com/eduardoaburtoa/fase2-despliegue-portafolios) · [Actividad 8](https://github.com/eduardoaburtoa/actividad8-observabilidad-portafolios) · [Actividad 9](https://github.com/eduardoaburtoa/actividad9-escalabilidad-gobernanza)
 
+<a id="arquitectura"></a>
+
 ## Arquitectura y resultados operativos
 
 ![Arquitectura](evidencias/arquitectura.png)
@@ -76,6 +86,8 @@ El despliegue local comprobó la recuperación de un contenedor detenido, el rec
 Cinco vistas: resultados, pipeline, incidentes, contexto y documentación. Muestra evidencias guardadas; no es monitoreo en vivo de una cuenta bancaria.
 
 ![Tablero local](evidencias/streamlit.png)
+
+<a id="rubrica"></a>
 
 ## Cobertura de la rúbrica
 
