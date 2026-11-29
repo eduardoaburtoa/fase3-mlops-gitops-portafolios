@@ -41,6 +41,6 @@ Conteo sin distinguir mayúsculas, sobre texto extraído del PDF. Las cifras son
 - Diez referencias APA por documento, tres secciones de referencias y tres tablas de cobertura. No se confunden las fuentes breves originales con esta bibliografía ampliada.
 - Cuatro figuras por documento; ocho láminas para la presentación personal.
 
-## Pendiente del autor
+## Presentación del autor
 
-Eduardo debe grabar su defensa con voz propia. El MP4 sintético se conserva, identificado como tal, hasta recibir y validar la nueva grabación. La revisión documental no cierra ese requisito ni garantiza una calificación.
+Eduardo entregó sus 8 respuestas grabadas; las preguntas y la intro visual usan IA declarada. La versión previa fue reemplazada y el teleprompter se retiró por solicitud del autor. La calificación depende del docente.

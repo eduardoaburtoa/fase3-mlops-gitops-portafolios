@@ -24,7 +24,7 @@ AUTHOR = 'Voz y presentación del autor'
 FILES = ['README.md', 'VALIDACION_RUBRICA.md', 'CHANGELOG.md',
          'documentos/01_Pipeline.md', 'documentos/02_Operacion.md', 'documentos/03_Portfolio.md',
          'documentos/README.md', 'video/COMO_GRABAR.md', 'video/Guion_entrevista.md',
-         'video/Teleprompter.md', 'evidencias/bitacora.md', 'evidencias/cierre_revision.md']
+         'evidencias/bitacora.md', 'evidencias/cierre_revision.md']
 DECLARATION = ('ChatGPT/Codex apoyó programación, pruebas, documentación, revisión visual y '
                'preparación de material de apoyo. La voz y la exposición del video son del autor; '
                'la asistencia de IA en guion y maquetación se conserva declarada.')
@@ -198,6 +198,9 @@ def commit_files(root, changes):
 
 def activate(source, root, confirmed):
     if not confirmed: raise ValueError('Confirma autoría con --confirmar-voz-propia después de escuchar el MP4.')
+    current = json.loads((root / 'evidencias/video_validacion.json').read_text())
+    if current.get('interviewer', {}).get('ai_generated'):
+        raise ValueError('La entrega incluye preguntas e intro con IA. Este activador de voz exclusiva no aplica; conserva la declaración mixta y prepara una revisión audiovisual.')
     source = source.resolve(); target = root / 'video/Entrevista_FaseIII.mp4'
     backup = root / 'video/_ensayo_sintetico.mp4'
     if source == backup.resolve(): raise ValueError('El respaldo del ensayo no puede activarse como voz propia.')

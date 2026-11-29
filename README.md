@@ -22,8 +22,7 @@ Asistente de preparación de revisiones de portafolio. Esta fase convierte el mo
 | <a id="pipeline"></a>**Pipeline explicativo** | [Leer](documentos/01_Pipeline.md) · [PDF](documentos/01_Pipeline.pdf) |
 | <a id="operacion"></a>**Operación del servicio** | [Leer](documentos/02_Operacion.md) · [PDF](documentos/02_Operacion.pdf) |
 | <a id="portfolio"></a>**Portfolio técnico estratégico** | [Leer](documentos/03_Portfolio.md) · [PDF](documentos/03_Portfolio.pdf) |
-| <a id="entrevista"></a>**Entrevista profesional** | [Video MP4 de 5 minutos](video/Entrevista_FaseIII.mp4) · [Guion](video/Guion_entrevista.md) |
-| **Graba tu presentación** | [Teleprompter de 6:40](video/Teleprompter.md) · [Ocho láminas PDF](video/Fondo_entrevista.pdf) · [Presentación HTML descargable](video/fondo_presentacion.html) · [Cómo grabar](video/COMO_GRABAR.md) |
+| <a id="entrevista"></a>**Entrevista profesional** | [Ver entrevista · 7:35](video/Entrevista_FaseIII.mp4) · [Guion](video/Guion_entrevista.md) |
 | **Proceso y revisión final** | [Bitácora](evidencias/bitacora.md) · [Versiones](evidencias/registro_versiones.md) · [Antes y después](evidencias/cierre_revision.md) |
 | **Evidencias y capturas** | [Índice verificable](evidencias/README.md) |
 | Automatización de integración y despliegue | [Pipeline](.github/workflows/pipeline.yml) |
@@ -98,6 +97,6 @@ Cinco vistas: resultados, pipeline, incidentes, contexto y documentación. Muest
 | Pipeline automatizado | CI, CD, pruebas, hashes y exportación MLflow |
 | Operación técnica | SLO, auditoría, incidentes y rollback ejecutado |
 | Portfolio profesional | Problema, valor esperado, decisiones, resultados y límites |
-| Presentación e entrevista | Material preparado; **grabación con voz propia pendiente**. Se conserva el MP4 sintético identificado |
+| Presentación e entrevista | Entrevista entregada: 8 respuestas con mi voz y 8 preguntas con IA; 7:35 en Full HD |
 
-La entrevista usa narración sintética y un guion dramatizado en primera persona. No reproduce la voz real del autor. [Bitácora y mejoras](CHANGELOG.md).
+Las respuestas están grabadas con la voz de Eduardo Aburto. Las 8 preguntas usan una voz femenina generada con IA y la introducción visual procede del clip de Gemini. Es una simulación académica de entrevista, no una entrevista laboral real. [Bitácora y mejoras](CHANGELOG.md).
