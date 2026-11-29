@@ -1,5 +1,10 @@
 # Bitácora de Fase III
 
+## 1.1.1 · 28 de noviembre de 2026
+
+- Actualicé el teleprompter con la trayectoria completa, las seis ramas integradas y la ejecución final aprobada.
+- Incorporé interpretación de errores, la meta de recall no alcanzada, trazabilidad local, optimización comprobada y límites del piloto. Conservé ocho láminas y objetivo de 6:40, sujeto a ensayo personal.
+
 ## 1.1.0 · 28 de noviembre de 2026
 
 - Amplié los tres documentos con datos, auditoría, optimización, stack y valor esperado del negocio.
