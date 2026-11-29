@@ -1,0 +1,102 @@
+[
+  {
+    "documento": "01_Pipeline.pdf",
+    "paginas": 10,
+    "secciones_md": 17,
+    "secciones_pdf": 17,
+    "encabezados": [
+      "Decisión y alcance",
+      "Integración y versionamiento",
+      "Despliegue y reconciliación",
+      "Pruebas y evidencia",
+      "Reproducción y límites",
+      "Pruebas automatizadas de datos",
+      "Pruebas de código y contrato de servicio",
+      "Versionado de modelos y artefactos",
+      "Secuencia de promoción y manejo del fallo",
+      "Evidencias de ejecución y lectura correcta",
+      "Continuidad técnica y criterio de cierre",
+      "Evidencia del proceso y fundamentos",
+      "Evidencia visual del desarrollo",
+      "Conclusiones",
+      "Referencias",
+      "Cobertura de la rúbrica",
+      "Autoría de la entrevista final"
+    ],
+    "autoria_encontrada": true,
+    "frases_literales": {
+      "voz femenina": true,
+      "simulación académica": true,
+      "Gemini": true
+    },
+    "pagina_cobertura": 10,
+    "sha256_md": "eb3bc252516344a76ceafdcebd943d9387d8ed6622d19548a501dd37e7bb94af",
+    "sha256_pdf": "268fc6c1a297844dfcca2b0e34abb4582e3df8b4001787291236691d54edeb2b"
+  },
+  {
+    "documento": "02_Operacion.pdf",
+    "paginas": 11,
+    "secciones_md": 17,
+    "secciones_pdf": 17,
+    "encabezados": [
+      "Arquitectura y responsabilidades",
+      "Contratos de observabilidad",
+      "Indicadores y presupuesto de error",
+      "Runbooks y resultados",
+      "Calidad auditoría y optimización",
+      "Métricas clave de desempeño y lectura operativa",
+      "Presupuestos y decisiones de atención",
+      "Estrategias de auditoría y reconstrucción del incidente",
+      "Acciones de optimización realizadas",
+      "Runbooks y límites de recuperación",
+      "Monitoreo futuro y criterio de gobierno",
+      "Evidencia del proceso y fundamentos",
+      "Evidencia visual del desarrollo",
+      "Conclusiones",
+      "Referencias",
+      "Cobertura de la rúbrica",
+      "Autoría de la entrevista final"
+    ],
+    "autoria_encontrada": true,
+    "frases_literales": {
+      "voz femenina": true,
+      "simulación académica": true,
+      "Gemini": true
+    },
+    "pagina_cobertura": 11,
+    "sha256_md": "68c2227060a42aa1f0242ce452221bc4f1268b1d304dad47df90279b66f165fd",
+    "sha256_pdf": "43bd5ea4f4667423cc29b63d44a1cd96789ea3e695f75483e1b8e27b262eea25"
+  },
+  {
+    "documento": "03_Portfolio.pdf",
+    "paginas": 11,
+    "secciones_md": 15,
+    "secciones_pdf": 15,
+    "encabezados": [
+      "Problema y propuesta de valor",
+      "Trayectoria y decisiones",
+      "Resultados y alcance demostrado",
+      "Economía y gobierno responsable",
+      "Presentación profesional y siguientes pasos",
+      "Valor de negocio y condición de viabilidad",
+      "Stack tecnológico y alternativas de diseño",
+      "Trayectoria completa del proyecto",
+      "Próximo hito de negocio",
+      "Evidencia del proceso y fundamentos",
+      "Evidencia visual del desarrollo",
+      "Conclusiones",
+      "Referencias",
+      "Cobertura de la rúbrica",
+      "Autoría de la entrevista final"
+    ],
+    "autoria_encontrada": true,
+    "frases_literales": {
+      "voz femenina": true,
+      "simulación académica": true,
+      "Gemini": true
+    },
+    "pagina_cobertura": 11,
+    "sha256_md": "2b68f0cbd7d19fe72bd2ee3cf058f92966b41ca49fea679b0c456d32465c3706",
+    "sha256_pdf": "512d53fb81b087585eea0563f73121bd13bb47906a2844daa848019fff8936d6"
+  }
+]

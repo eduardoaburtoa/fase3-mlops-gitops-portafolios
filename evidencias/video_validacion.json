@@ -23,6 +23,7 @@
     1920,
     1080
   ],
-  "chapters": 8,
-  "decode_errors": 0
+  "decode_errors": 0,
+  "secciones_logicas": 8,
+  "nota_secciones": "8 pares de pregunta y respuesta; son secciones lógicas, no capítulos del contenedor MP4."
 }

@@ -24,9 +24,35 @@ jobs:
           path: |
             evidencias/
             runtime/mlruns/
+  documents:
+    name: Regenerate Word and PDF from Markdown
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install document renderer
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends libreoffice-writer fonts-liberation fonts-crosextra-carlito
+          pip install -r requirements-docs.txt pytest==9.1.1
+      - name: Regenerate without using previous Word or PDF
+        run: |
+          rm documentos/01_Pipeline.docx documentos/01_Pipeline.pdf documentos/02_Operacion.docx documentos/02_Operacion.pdf documentos/03_Portfolio.docx documentos/03_Portfolio.pdf
+          python scripts/build_reports.py > document-parity.json
+          python -m pytest pruebas/test_paridad_documentos.py -q
+      - uses: actions/upload-artifact@v4
+        with:
+          name: regenerated-reports-${{ github.sha }}
+          path: |
+            documentos/0*.docx
+            documentos/0*.pdf
+            document-parity.json
   deploy-staging:
     if: github.ref == 'refs/heads/main'
-    needs: validate
+    needs: [validate, documents]
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

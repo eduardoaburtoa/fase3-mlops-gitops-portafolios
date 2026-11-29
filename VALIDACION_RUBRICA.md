@@ -23,6 +23,6 @@ Esta matriz documenta cobertura y evidencias. La calificación y la evaluación 
 
 ## Revisión editorial · 28 de noviembre de 2026
 
-Los PDF finales contienen 10, 11 y 10 páginas, respectivamente: 8, 9 y 8 de contenido, excluyendo portada y declaración de IA. Se verificaron visualmente tablas y figuras. Cada documento incluye diez referencias, conclusiones propias y cobertura de los cuatro apartados. El portfolio incorpora el stack y las proyecciones de Fase I, identificadas como expectativas, no resultados financieros observados.
+Los PDF finales contienen 10, 11 y 11 páginas, respectivamente: 8, 9 y 9 de contenido, excluyendo portada y declaración de IA. Se verificaron visualmente tablas y figuras. Cada documento incluye diez referencias, conclusiones propias y cobertura de los cuatro apartados. El portfolio incorpora el stack y las proyecciones de Fase I, identificadas como expectativas, no resultados financieros observados.
 
 Los tres Google Docs se actualizaron en el mismo enlace y se abrieron sin cuenta en una ventana de incógnito. Se incorporaron bitácora, registro de versiones, capturas reales de Actions y Docker, y material para la grabación personal. [Comparación y ramas](evidencias/cierre_revision.md).
