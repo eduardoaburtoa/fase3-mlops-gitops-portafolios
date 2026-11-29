@@ -1,5 +1,12 @@
 # Bitácora de Fase III
 
+## 1.1.2 · 28 de noviembre de 2026
+
+- Preparé el activador coordinado del video, con respaldo, medición real y candado de consistencia; no lo ejecuté sobre la entrega.
+- Añadí navegación interna de nueve destinos al README.
+- Conservé las declaraciones vigentes y los PDF/Word actuales hasta activar una grabación personal verificada.
+- Verifiqué de nuevo los tres Google Docs en incógnito. Los PDF mantienen 10, 11 y 10 páginas; sus tablas de cobertura están en las páginas 10, 11 y 10, respectivamente.
+
 ## 1.1.1 · 28 de noviembre de 2026
 
 - Actualicé el teleprompter con la trayectoria completa, las seis ramas integradas y la ejecución final aprobada.

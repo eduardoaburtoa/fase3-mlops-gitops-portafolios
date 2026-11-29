@@ -26,3 +26,18 @@ ffmpeg -v error -i Entrevista_Eduardo_original.mp4 -f null -
 Comprobar duración de 300 a 420 segundos, imagen y audio presentes y ausencia de errores de decodificación. Escuchar principio, mitad y final; confirmar que las ocho preguntas y respuestas sean comprensibles. El análisis de codecs no puede verificar quién habla: Eduardo deberá confirmar que la grabación y la narración son propias.
 
 Tras recibir y revisar la grabación, se reemplazará el MP4, se actualizará video_validacion.json y se retirarán las declaraciones de narración sintética de la documentación vigente. Mientras tanto, esas declaraciones permanecen y la autenticidad de una defensa personal sigue pendiente.
+
+## Activación coordinada del MP4
+
+El script está preparado, pero **no se ha ejecutado sobre la entrega**. Primero escuchar el archivo completo y confirmar que la voz y la exposición son propias. Los codecs no demuestran identidad. Si se incluye una introducción generada con IA, conservar su atribución visual; no presentarla como una filmación real.
+
+Desde la raíz del repositorio, con Python 3, FFmpeg, LibreOffice y Poppler instalados y `ffprobe`, `ffmpeg`, `soffice` y `pdftotext` disponibles en PATH:
+
+```bash
+python3 scripts/activar_voz_propia.py "/ruta/Entrevista_Eduardo_final.mp4" --confirmar-voz-propia
+python -m pytest pruebas -q
+```
+
+El script también reconoce las herramientas ya instaladas en el entorno local de Codex. En otra computadora deben instalarse los requisitos; el candado de PDF requiere Poppler también en CI una vez activada la voz propia. En macOS, LibreOffice puede requerir añadir `/Applications/LibreOffice.app/Contents/MacOS` al PATH. El proceso verifica pistas, duración y decodificación, prepara las sustituciones de los doce textos y la declaración, actualiza Word y vuelve a exportar PDF. Si detecta afirmaciones desconocidas o falla una dependencia, no publica los cambios preparados. Imprime archivos tocados y menciones sin resolver. Mantiene el primer video como respaldo y no lo sobrescribe al repetir la activación. No hace commit ni sube archivos por sí solo.
+
+Después: revisar visualmente PDF y Word, comprobar paginación y actualizar los tres Google Docs en sus mismos enlaces. El script no dispone de credenciales para editar esos documentos remotos. La revisión del video debe confirmar que las ocho respuestas son audibles y que la presentación no incorpora cifras o atribuciones falsas. Sólo después publicar el conjunto en un PR con pruebas aprobadas.
