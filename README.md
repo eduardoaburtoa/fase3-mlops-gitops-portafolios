@@ -22,7 +22,7 @@ Asistente de preparación de revisiones de portafolio. Esta fase convierte el mo
 | <a id="pipeline"></a>**Pipeline explicativo** | [Leer](documentos/01_Pipeline.md) · [PDF](documentos/01_Pipeline.pdf) |
 | <a id="operacion"></a>**Operación del servicio** | [Leer](documentos/02_Operacion.md) · [PDF](documentos/02_Operacion.pdf) |
 | <a id="portfolio"></a>**Portfolio técnico estratégico** | [Leer](documentos/03_Portfolio.md) · [PDF](documentos/03_Portfolio.pdf) |
-| <a id="entrevista"></a>**Entrevista profesional** | [Ver entrevista · 7:35](video/Entrevista_FaseIII.mp4) · [Guion](video/Guion_entrevista.md) |
+| <a id="entrevista"></a>**Entrevista profesional** | [▶ Ver entrevista en Google Drive · 7:35](https://drive.google.com/file/d/1usK69HJHARL4hdwNqO5ZKLk-a0NzFWYd/view) · [Archivo MP4](video/Entrevista_FaseIII.mp4) · [Guion](video/Guion_entrevista.md) |
 | **Proceso y revisión final** | [Bitácora](evidencias/bitacora.md) · [Versiones](evidencias/registro_versiones.md) · [Antes y después](evidencias/cierre_revision.md) |
 | **Evidencias y capturas** | [Índice verificable](evidencias/README.md) |
 | Automatización de integración y despliegue | [Pipeline](.github/workflows/pipeline.yml) |
