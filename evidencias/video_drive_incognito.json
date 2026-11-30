@@ -1,0 +1,11 @@
+{
+  "fecha_local": "2026-11-29",
+  "zona_horaria": "America/Mexico_City",
+  "url": "https://drive.google.com/file/d/1usK69HJHARL4hdwNqO5ZKLk-a0NzFWYd/view",
+  "metodo": "Google Chrome, ventana de incógnito; página con enlace Acceder y sin sesión de Google.",
+  "resultado": "Reproducción iniciada; progreso observado de 0:00 a 0:07 y 0:10 de 7:35. Chrome indicó reproducción de audio. Se pausó al concluir la comprobación.",
+  "reproduccion_sin_cuenta": true,
+  "alcance": "Comprobación de inicio y avance; no es una revisión audiovisual completa de los 7:35.",
+  "permisos": "Cualquier persona con el enlace, lector",
+  "video_modificado": false
+}
