@@ -62,6 +62,20 @@ streamlit run app.py
 
 El servicio se publica únicamente en `127.0.0.1:18083`. Los experimentos MLflow quedan en `runtime/mlruns`; puede abrirse el panel con `mlflow ui --backend-store-uri runtime/mlruns`. El pipeline de GitHub despliega en un ejecutor temporal: es una demostración funcional de CD, no un alojamiento permanente.
 
+## Regenerar los documentos
+
+Los tres Markdown finales en `documentos/` son la fuente del contenido. El exportador conserva la portada Tecmilenio, el azul BBVA y el logotipo de Vértice AI Consulting mediante `documentos/Plantilla.docx`; la tabla de IA se alimenta de `documentos/declaracion_ia.json`.
+
+Instalar LibreOffice y, desde la raíz del repositorio, ejecutar:
+
+```bash
+python -m pip install -r requirements-docs.txt
+python scripts/build_reports.py
+python -m pytest pruebas/test_paridad_documentos.py -q
+```
+
+En Ubuntu: `sudo apt-get install libreoffice-writer fonts-liberation`. En macOS puede usarse LibreOffice.app. Si no está en PATH, pasar `--soffice /ruta/al/ejecutable`. El exportador no usa Word o PDF previos como entrada ni modifica los Markdown; genera los tres pares y comprueba sus encabezados y autoría antes de sustituirlos. `--output-dir /ruta/de/salida` permite comprobar una generación limpia. La paginación puede variar con las fuentes del sistema; revisar las páginas exportadas antes de entregar.
+
 ## Contexto y límites
 
 Los 150 clientes con personalidad de superhéroes y villanos son ficticios, con posiciones de 5 a 20 millones de pesos. El corretaje de 1 % por compra y 1 % por venta es un supuesto académico, no una tarifa verificada de BBVA. La aplicación exige compatibilidad de perfil y beneficio incremental positivo después de costos para considerar una revisión. No garantiza rendimientos ni ejecuta migraciones.

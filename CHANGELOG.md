@@ -1,5 +1,12 @@
 # Bitácora de Fase III
 
+## 29 de noviembre de 2026 · Paridad Markdown y PDF
+
+- Causa: la sección final se añadió a Markdown, pero los Word se modificaron por una ruta independiente y los PDF se exportaron desde esos Word. No fue un límite de página de LibreOffice. El exportador local anterior tampoco estaba versionado ni reconocía `###` como encabezado.
+- Restituí `scripts/build_reports.py`, con plantilla versionada y dependencias documentadas, para regenerar los tres Word y PDF directamente desde sus Markdown finales.
+- Añadí pruebas que abren cada PDF, comprueban todos los encabezados `##`/`###`, la declaración completa de autoría y la fila Gemini en Sí. Actions valida tanto los PDF publicados como una regeneración limpia sin Word/PDF previos.
+- Renombré `chapters` a `secciones_logicas`: son 8 pares de pregunta y respuesta, no capítulos del contenedor. Los bytes y SHA-256 del video se conservan.
+
 ## 29 de noviembre de 2026 · Entrevista final publicada
 
 - Reemplacé el MP4 anterior por la entrevista de 7:35 con mis 8 respuestas grabadas, 8 preguntas con voz femenina generada con IA e intro visual de Gemini.

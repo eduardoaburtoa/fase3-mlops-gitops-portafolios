@@ -13,7 +13,7 @@ Los tres documentos de Google fueron actualizados en su mismo enlace y comprobad
 
 ## Extensión y revisión
 
-Pipeline: 10 páginas (8 de contenido); Operación: 11 (9 de contenido); Portfolio: 10 (8 de contenido). Cada documento contiene portada, declaración de IA, cuatro figuras, diez referencias y cobertura de los cuatro entregables.
+Pipeline: 10 páginas (8 de contenido); Operación: 11 (9 de contenido); Portfolio: 11 (9 de contenido). Cada documento contiene portada, declaración de IA, cuatro figuras, diez referencias y cobertura de los cuatro entregables.
 
 [Ocho láminas](../video/Fondo_entrevista.pdf) · [Guion final](../video/Guion_entrevista.md) · [Producción y validación](../video/COMO_GRABAR.md). La entrevista final está entregada.
 
