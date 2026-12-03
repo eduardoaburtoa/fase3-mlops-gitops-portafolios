@@ -1,5 +1,13 @@
 # Bitácora de Fase III
 
+## 2 de diciembre de 2026 · Revisión de la entrega publicada
+
+- Reejecuté las 25 pruebas: todas aprobadas. Las cinco vistas de Streamlit no reportaron excepciones.
+- Comprobé los enlaces locales de Markdown: ninguno roto. Los SHA-256 de los tres PDF y del video coinciden con sus evidencias; las extensiones son 10, 11 y 11 páginas.
+- Actualicé el recuento de pruebas y la referencia de Actions en la matriz de cobertura; añadí el acceso de Drive al índice documental y al guion.
+- Aclaré el contexto histórico de las 9 pruebas mencionadas en la grabación, sin cambiar las respuestas del autor ni el video.
+- Conservé el contenido de los tres informes, el modelo y el umbral 0.20. Persiste un aviso de deprecación de httpx/Starlette en el entorno local; no impide las pruebas.
+
 ## 29 de noviembre de 2026 · Paridad Markdown y PDF
 
 - Causa: la sección final se añadió a Markdown, pero los Word se modificaron por una ruta independiente y los PDF se exportaron desde esos Word. No fue un límite de página de LibreOffice. El exportador local anterior tampoco estaba versionado ni reconocía `###` como encabezado.

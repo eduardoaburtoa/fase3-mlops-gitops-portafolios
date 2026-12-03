@@ -2,7 +2,9 @@
 
 Las respuestas están grabadas con la voz de Eduardo Aburto. Las 8 preguntas usan una voz femenina generada con IA y la introducción visual procede del clip de Gemini. Es una simulación académica de entrevista, no una entrevista laboral real.
 
-[Ver el video de 7:35](Entrevista_FaseIII.mp4) · [Validación](../evidencias/video_validacion.json)
+[Ver el video de 7:35 en Google Drive](https://drive.google.com/file/d/1usK69HJHARL4hdwNqO5ZKLk-a0NzFWYd/view) · [Archivo MP4](Entrevista_FaseIII.mp4) · [Validación](../evidencias/video_validacion.json)
+
+> **Nota de actualización · 2 de diciembre de 2026:** conservo el guion de las respuestas grabadas. La mención de 9 pruebas corresponde a la etapa presentada en el video; la suite actual tiene 25 pruebas aprobadas, incluidas las verificaciones posteriores de autoría y paridad documental.
 
 ## 1. Qué problema resuelvo
 
